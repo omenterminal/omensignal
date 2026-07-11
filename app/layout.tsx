@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "OMEN — See it before it happens.",
+    title: "OMEN",
     description:
       "On-chain narrative & sentiment intelligence. OMEN reads the market before the crowd does.",
     images: ["/banner.png"],
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@omenterminal",
-    title: "OMEN — See it before it happens.",
+    title: "OMEN",
     description:
       "On-chain narrative & sentiment intelligence. OMEN reads the market before the crowd does.",
     images: ["/banner.png"],
