@@ -27,6 +27,11 @@ export const metadata: Metadata = {
     ],
     apple: [{ url: "/logo.png" }],
   },
+  verification: {
+    other: {
+      "virtual-protocol-site-verification": "3dacaa8a4f7e84019cace57e4955e0b7",
+    },
+  },
   openGraph: {
     title: "OMEN — See it before it happens.",
     description:
