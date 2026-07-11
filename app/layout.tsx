@@ -17,7 +17,7 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   // TODO: replace with the production domain before launch
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  title: "OMEN — See it before it happens.",
+  title: "OMEN",
   description:
     "On-chain narrative & sentiment intelligence. OMEN reads the market before the crowd does. Early access coming soon.",
   icons: {
