@@ -20,6 +20,13 @@ export const metadata: Metadata = {
   title: "OMEN — See it before it happens.",
   description:
     "On-chain narrative & sentiment intelligence. OMEN reads the market before the crowd does. Early access coming soon.",
+  icons: {
+    icon: [
+      { url: "/logo.png", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    apple: [{ url: "/logo.png" }],
+  },
   openGraph: {
     title: "OMEN — See it before it happens.",
     description:
